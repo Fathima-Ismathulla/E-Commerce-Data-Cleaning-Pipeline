@@ -115,7 +115,9 @@ date_index = random.sample(list(df.index), 30)
 for idx in date_index:
     df.loc[idx, "Order Date"] = "invalid-date"
 
+# =============
 # Final Output
+# =============
 
     # Raw
 df.to_csv("raw_orders.csv", index=False)
@@ -126,7 +128,9 @@ print("Raw Records:", len(df))
 
 clean_df = df.copy()
 
+# ======
 # Bonus 
+# ======
 
 # Create - Cleaning Log
 cleaning_log = []
