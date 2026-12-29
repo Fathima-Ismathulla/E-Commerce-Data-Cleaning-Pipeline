@@ -12,18 +12,18 @@ Quantity,
 Price,
 City,
 Order Date,
-Add Problems,
+
+Add Problems:
 Missing prices,
 Duplicate orders,
 Invalid quantities,
 Inconsistent city names,
 Incorrect date formats.
 
-Requirements
-
+Requirements:
 Clean the entire dataset.
 
-Final Output
+Final Output:
 
 raw_orders.csv
        ↓
