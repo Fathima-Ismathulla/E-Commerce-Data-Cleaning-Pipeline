@@ -11,7 +11,7 @@ Category,
 Quantity,
 Price,
 City,
-Order Date,
+Order Date.
 
 Add Problems:
 Missing prices,
